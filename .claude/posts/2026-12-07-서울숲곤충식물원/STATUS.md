@@ -11,3 +11,7 @@ Freedom Lab 인계 번호는 WORK/2026-12-07/witchbloom82/piece-8-g1-v1. 승인�
 - 대표 표지는 한국관광공사 TourAPI 곤충식물원 온실 내부 사진 3442117을 잘라 제목을 넣었다. 가족 편의시설·교통 안내 옆에는 기저귀 교환대 3442119와 서울숲 점자안내판 3442120을 넣었다. 공공누리 제1유형. 사진 출처 https://www.udy.co.kr/places/4a96c9fd-128f-4ed5-9773-aaf7ae797d10
 - 늦게 도착했을 때의 야외 산책 문단에는 CartoonChess의 2023년 1월 산책로 자료사진, 나비정원 문단에는 Youkseo의 2014년 9월 꽃과 나비 자료사진을 넣었다. GPT 이미지로 색조를 참고하고 실제 배치본은 원본 픽셀의 색상만 조정했다. 각각 촬영 시기·출처·보정·CC BY-SA 4.0을 표기했다. https://commons.wikimedia.org/wiki/File:Snowy_path_in_Seoul_Forest.jpg · https://commons.wikimedia.org/wiki/File:Flowers_and_butterfly_in_seoul_forest_park.JPG
 - 12월 곤충식물원 10:00~16:00, 입장 마감 15:30, 월요일 휴관. 나비정원은 5~10월 운영. 서울시 시설 안내 https://parks.seoul.go.kr/park/detailView.do?pIdx=5 · 서울시 공원 FAQ https://parks.seoul.go.kr/content.do?key=2604070012
+
+## 하단 CTA 보완
+
+2026.12.07 네이버 목록 표시 19:53. 같은 임시글의 출처·태그 뒤 맨 마지막에 16:9 CTA 카드를 추가했다. 문구는 ‘공감 💗 + 이웃추가’와 ‘뚜벅이 당일치기 코스 꾸준히 올려요’이며 우하단에 블로그 주소가 있다. 새 편집기에서 목록의 해당 제목을 다시 열어 사진 6장, 360px 모바일 화면의 마지막 CTA 이미지 로드를 확인했다. 배경은 CartoonChess의 2021년 12월 서울숲 실사진을 잘라 조판했다. https://commons.wikimedia.org/wiki/File:Snowy_Seoul_Forest.jpg · CC BY-SA 4.0. 원본·이용조건·변경 내용은 카드 직전 본문에 표기했다.
